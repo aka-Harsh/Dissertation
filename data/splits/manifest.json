@@ -1,0 +1,148 @@
+{
+  "created_utc": "2026-07-03T02:41:14Z",
+  "seed": 42,
+  "smoke": false,
+  "split_fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_sizes": {
+    "resumes": {
+      "train": 139118,
+      "val": 29811,
+      "test": 29811
+    },
+    "jds": {
+      "train": 99278,
+      "val": 21274,
+      "test": 21275
+    }
+  },
+  "pools": {
+    "defense_pool": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\defense_pool.parquet",
+      "rows": 2000,
+      "sha256": "c0d25a245a7b1b93c36c5c23e981bd50e693b10bdd361388065466f8cba6a507"
+    },
+    "gold_candidates": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\gold_candidates.parquet",
+      "rows": 1000,
+      "sha256": "4b4f3f6b68334c7c1ab804f9578f1280e29b3506d360cd4a2f3ce4db78b9496c"
+    },
+    "silver_eval": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\silver_eval.parquet",
+      "rows": 1000,
+      "sha256": "e9eb9a30d404a06440dfcdfd2d644df1ae9bedcf2380e885f650534f22a55b8f"
+    },
+    "silver_pool": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\silver_pool.parquet",
+      "rows": 5000,
+      "sha256": "cbe45949c5174c0475caee9209a9eeac1f322ef962114337c093376f701655cc"
+    },
+    "test_reserve": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\test_reserve.parquet",
+      "rows": 1000,
+      "sha256": "261b1a64f7f86e27c60cd9c9b60b966ae5e5d58a93671df18ae8cc33d0b1f9b5"
+    },
+    "train_reserve": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\train_reserve.parquet",
+      "rows": 3000,
+      "sha256": "12d15e5331d1f02e1d81875ee4fe6ac867fdaebdfebf0c48032f3fca568a1ed5"
+    },
+    "val_pairs": {
+      "path": "C:\\Users\\harsh\\OneDrive\\Desktop\\Disseratation-2\\data\\pairs\\val_pairs.parquet",
+      "rows": 500,
+      "sha256": "55bb26b38cb0d94d02b606143e6c7be25e053be6a6315463faf6d5e1bd3d045e"
+    }
+  },
+  "hard_negative_fraction": 0.3,
+  "keyword_families": {
+    "backend": [
+      "Java",
+      "Python",
+      "PHP",
+      "Node.js",
+      "Ruby",
+      "Golang",
+      "Scala",
+      ".NET",
+      "C++",
+      "C",
+      "Rust",
+      "Elixir",
+      "Erlang",
+      "C#"
+    ],
+    "frontend": [
+      "JavaScript",
+      "Markup",
+      "Vue.js",
+      "Angular",
+      "React"
+    ],
+    "mobile": [
+      "Android",
+      "iOS",
+      "React Native",
+      "Flutter",
+      "Unity"
+    ],
+    "qa": [
+      "QA",
+      "QA Automation"
+    ],
+    "data": [
+      "Data Science",
+      "Data Analyst",
+      "Data Engineer",
+      "SQL",
+      "Machine Learning",
+      "Big Data",
+      "ML"
+    ],
+    "ops": [
+      "DevOps",
+      "Sysadmin",
+      "Security",
+      "SRE",
+      "Embedded"
+    ],
+    "management": [
+      "Project Manager",
+      "Product Manager",
+      "Scrum Master",
+      "Agile Coach",
+      "Lead",
+      "Delivery Manager",
+      "Product Owner"
+    ],
+    "design": [
+      "Design",
+      "UI/UX",
+      "Artist",
+      "3D",
+      "Graphic Design",
+      "Illustrator"
+    ],
+    "business": [
+      "Sales",
+      "Marketing",
+      "SEO",
+      "Business Analyst",
+      "HR",
+      "Recruiter",
+      "Support",
+      "Copywriting",
+      "Account Manager",
+      "Business Development",
+      "Customer Service",
+      "Technical Writing",
+      "Marketing Analyst"
+    ]
+  },
+  "source_datasets": [
+    "lang-uk/recruitment-dataset-job-descriptions-english",
+    "lang-uk/recruitment-dataset-candidate-profiles-english"
+  ]
+}
