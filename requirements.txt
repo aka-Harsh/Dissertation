@@ -1,0 +1,16 @@
+# torch is installed separately with the CUDA index (see README / task.md Step 0)
+transformers>=4.40.0
+datasets>=2.19.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyarrow>=14.0.0
+tqdm>=4.66.0
+pyyaml>=6.0
+scikit-learn>=1.3.0
+bert-score>=0.3.13
+anthropic>=0.40.0
+accelerate>=0.30.0
+matplotlib>=3.8.0
+requests>=2.31.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0

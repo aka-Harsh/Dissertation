@@ -1,0 +1,94 @@
+# Central configuration — every script reads this file. Values here are the
+# locked decisions from task.md's Decision Register; change deliberately.
+
+seed: 42
+
+paths:
+  data_dir: data
+  pairs_dir: data/pairs
+  splits_dir: data/splits
+  gold_dir: data/gold
+  silver_dir: data/silver
+  manipulated_dir: data/manipulated
+  manipulated_defense_dir: data/manipulated_defense
+  embeddings_dir: data/embeddings
+  checkpoints_dir: checkpoints
+  results_dir: results
+
+dataset:
+  jd_dataset: lang-uk/recruitment-dataset-job-descriptions-english
+  resume_dataset: lang-uk/recruitment-dataset-candidate-profiles-english
+  min_text_chars: 300          # drop JDs/resumes shorter than this after composition
+  max_text_chars: 8000         # truncate texts (prompt cost + 512-token encoders anyway)
+  jd_reuse_cap: 5              # max pairs a single JD may appear in (per split)
+
+splits:                        # fractions by id, applied independently to resumes and JDs
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+pairing:
+  hard_negative_fraction: 0.30   # D3: fraction of negatives drawn from same keyword family
+
+pools:                         # sizes; pos = keyword-positive count within the pool
+  gold_candidates:   {split: test,  n: 1000, pos: 500}
+  silver_eval:       {split: test,  n: 1000, pos: 500}
+  test_reserve:      {split: test,  n: 1000, pos: 500}
+  val_pairs:         {split: val,   n: 500,  pos: 250}
+  silver_pool:       {split: train, n: 5000, pos: 2500}
+  defense_pool:      {split: train, n: 2000, pos: 1000}
+  train_reserve:     {split: train, n: 3000, pos: 1500}
+
+gold:
+  model: claude-sonnet-5       # intro pricing $2/$10 through 2026-08-31 (vs 4.6 at $3/$15)
+  max_output_tokens: 800       # sonnet-5 adaptive thinking counts against max_tokens;
+                               # 200 truncated the JSON on long-thinking pairs
+  temperature: null            # sonnet-5 rejects non-default sampling params (400)
+  cost_cap_usd: 8.0            # abort batch submission if projected cost exceeds this
+  price_input_per_mtok: 2.0
+  price_output_per_mtok: 10.0
+  batch_discount: 0.5
+
+silver:
+  backend: api                 # D16: "api" = Claude Haiku batch (~$9, ~1h);
+                               # "ollama" = local qwen (free, ~2.5 days on RTX 4050)
+  pools: [silver_pool, val_pairs, silver_eval]
+  # -- api backend --
+  model_api: claude-haiku-4-5
+  max_output_tokens: 150
+  temperature: 0.0
+  cost_cap_usd: 12.0
+  price_input_per_mtok: 1.0
+  price_output_per_mtok: 5.0
+  batch_discount: 0.5
+  # -- ollama backend (fallback) --
+  model: qwen2.5:7b
+  ollama_url: http://localhost:11434
+  num_ctx: 8192                # default 2048 silently truncates JD+resume
+
+manipulation:
+  subset_size: 250             # D6: same 250 gold pairs for all attackers
+  attackers_local: ["qwen2.5:7b", "llama3:8b", "mistral:7b-instruct"]
+  attacker_api: claude-sonnet-5   # intro pricing $2/$10 through 2026-08-31
+  api_max_output_tokens: 1200
+  api_cost_cap_usd: 10.0
+  api_price_input_per_mtok: 2.0
+  api_price_output_per_mtok: 10.0
+  api_batch_discount: 0.5
+  strategies: [professional_rewrite, keyword_optimize, structural_reorganize, multi_pass]
+  bertscore_threshold: 0.85    # D12: below this -> excluded from diagnostics
+  defense_strategies: [professional_rewrite, keyword_optimize]   # Step 4b
+
+training:
+  backbones:
+    - bert-base-uncased
+    - intfloat/e5-large-v2
+    - microsoft/deberta-v3-base
+  max_length: 512
+  encoder_lr: 2.0e-5
+  head_lr: 1.0e-4
+  batch_size: 4
+  grad_accum: 8
+  max_epochs: 10
+  early_stop_patience: 2
+  fp16: true

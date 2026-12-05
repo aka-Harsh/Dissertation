@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Cached embeddings (~1.1 GB) - regenerate with:
+#   python -m src.diagnostics.extract_embeddings --backbone <id> [--finetuned]
+data/embeddings/
+
+# Trained checkpoints (~5 GB) and run logs
+checkpoints/
+logs/
+
+# Environment / OS
+.env
+.DS_Store
+Thumbs.db
