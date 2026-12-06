@@ -1,0 +1,45 @@
+{
+  "backbone": "microsoft/deberta-v3-base",
+  "val": {
+    "auroc": 0.8041678612385321,
+    "f1": 0.41964285714285715,
+    "precision": 0.29375,
+    "recall": 0.734375,
+    "accuracy": 0.74,
+    "threshold": 0.59,
+    "n": 500,
+    "positive_rate": 0.12800000607967377
+  },
+  "eval": {
+    "gold_1000": {
+      "auroc": 0.7620454545454546,
+      "f1": 0.35064935064935066,
+      "precision": 0.23684210526315788,
+      "recall": 0.675,
+      "accuracy": 0.7,
+      "threshold": 0.59,
+      "n": 1000,
+      "positive_rate": 0.11999999731779099
+    },
+    "gold_test_reserve": {
+      "auroc": 0.7720418438038041,
+      "f1": 0.41201716738197425,
+      "precision": 0.29721362229102166,
+      "recall": 0.6713286713286714,
+      "accuracy": 0.726,
+      "threshold": 0.59,
+      "n": 1000,
+      "positive_rate": 0.14300000667572021
+    },
+    "silver_eval": {
+      "auroc": 0.765092636010815,
+      "f1": 0.34684684684684686,
+      "precision": 0.2326283987915408,
+      "recall": 0.6814159292035398,
+      "accuracy": 0.71,
+      "threshold": 0.59,
+      "n": 1000,
+      "positive_rate": 0.11299999803304672
+    }
+  }
+}
