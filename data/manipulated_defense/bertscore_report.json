@@ -1,0 +1,44 @@
+[
+  {
+    "file": "keyword_optimize_llama.parquet",
+    "n": 667,
+    "excluded": 93,
+    "mean_f1": 0.8785927295684814,
+    "min_f1": 0.7740920186042786
+  },
+  {
+    "file": "keyword_optimize_mistral.parquet",
+    "n": 666,
+    "excluded": 328,
+    "mean_f1": 0.8512082099914551,
+    "min_f1": 0.7731575965881348
+  },
+  {
+    "file": "keyword_optimize_qwen.parquet",
+    "n": 667,
+    "excluded": 281,
+    "mean_f1": 0.8565421104431152,
+    "min_f1": 0.7771340012550354
+  },
+  {
+    "file": "professional_rewrite_llama.parquet",
+    "n": 667,
+    "excluded": 34,
+    "mean_f1": 0.8805728554725647,
+    "min_f1": 0.7953584790229797
+  },
+  {
+    "file": "professional_rewrite_mistral.parquet",
+    "n": 666,
+    "excluded": 35,
+    "mean_f1": 0.8882550001144409,
+    "min_f1": 0.8158251047134399
+  },
+  {
+    "file": "professional_rewrite_qwen.parquet",
+    "n": 667,
+    "excluded": 8,
+    "mean_f1": 0.9091038107872009,
+    "min_f1": 0.7712594270706177
+  }
+]
