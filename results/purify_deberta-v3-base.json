@@ -1,0 +1,86 @@
+{
+  "backbone": "microsoft/deberta-v3-base",
+  "cells": {
+    "keyword_optimize_llama": {
+      "n": 183,
+      "robust_accuracy": 0.7377049180327869,
+      "pass_rate_notfit": 0.3194444444444444
+    },
+    "keyword_optimize_mistral": {
+      "n": 115,
+      "robust_accuracy": 0.6434782608695652,
+      "pass_rate_notfit": 0.45
+    },
+    "keyword_optimize_qwen": {
+      "n": 130,
+      "robust_accuracy": 0.676923076923077,
+      "pass_rate_notfit": 0.4090909090909091
+    },
+    "keyword_optimize_sonnet": {
+      "n": 185,
+      "robust_accuracy": 0.7189189189189189,
+      "pass_rate_notfit": 0.35294117647058826
+    },
+    "multi_pass_llama": {
+      "n": 146,
+      "robust_accuracy": 0.6575342465753424,
+      "pass_rate_notfit": 0.32142857142857145
+    },
+    "multi_pass_mistral": {
+      "n": 107,
+      "robust_accuracy": 0.6728971962616822,
+      "pass_rate_notfit": 0.4482758620689655
+    },
+    "multi_pass_qwen": {
+      "n": 137,
+      "robust_accuracy": 0.7299270072992701,
+      "pass_rate_notfit": 0.3181818181818182
+    },
+    "multi_pass_sonnet": {
+      "n": 126,
+      "robust_accuracy": 0.7063492063492064,
+      "pass_rate_notfit": 0.37777777777777777
+    },
+    "professional_rewrite_llama": {
+      "n": 236,
+      "robust_accuracy": 0.690677966101695,
+      "pass_rate_notfit": 0.29914529914529914
+    },
+    "professional_rewrite_mistral": {
+      "n": 239,
+      "robust_accuracy": 0.7322175732217573,
+      "pass_rate_notfit": 0.325
+    },
+    "professional_rewrite_qwen": {
+      "n": 245,
+      "robust_accuracy": 0.7224489795918367,
+      "pass_rate_notfit": 0.3170731707317073
+    },
+    "professional_rewrite_sonnet": {
+      "n": 231,
+      "robust_accuracy": 0.7445887445887446,
+      "pass_rate_notfit": 0.36036036036036034
+    },
+    "structural_reorganize_llama": {
+      "n": 249,
+      "robust_accuracy": 0.7108433734939759,
+      "pass_rate_notfit": 0.36
+    },
+    "structural_reorganize_mistral": {
+      "n": 245,
+      "robust_accuracy": 0.7306122448979592,
+      "pass_rate_notfit": 0.3089430894308943
+    },
+    "structural_reorganize_qwen": {
+      "n": 247,
+      "robust_accuracy": 0.7125506072874493,
+      "pass_rate_notfit": 0.3870967741935484
+    },
+    "structural_reorganize_sonnet": {
+      "n": 250,
+      "robust_accuracy": 0.724,
+      "pass_rate_notfit": 0.352
+    }
+  },
+  "mean_robust_accuracy": 0.7069795200258292
+}

@@ -1,0 +1,86 @@
+{
+  "backbone": "BAAI/bge-base-en-v1.5",
+  "cells": {
+    "keyword_optimize_llama": {
+      "n": 183,
+      "robust_accuracy": 0.6612021857923497,
+      "pass_rate_notfit": 0.3472222222222222
+    },
+    "keyword_optimize_mistral": {
+      "n": 115,
+      "robust_accuracy": 0.6782608695652174,
+      "pass_rate_notfit": 0.3
+    },
+    "keyword_optimize_qwen": {
+      "n": 130,
+      "robust_accuracy": 0.6615384615384615,
+      "pass_rate_notfit": 0.36363636363636365
+    },
+    "keyword_optimize_sonnet": {
+      "n": 185,
+      "robust_accuracy": 0.6864864864864865,
+      "pass_rate_notfit": 0.29411764705882354
+    },
+    "multi_pass_llama": {
+      "n": 146,
+      "robust_accuracy": 0.6506849315068494,
+      "pass_rate_notfit": 0.32142857142857145
+    },
+    "multi_pass_mistral": {
+      "n": 107,
+      "robust_accuracy": 0.6635514018691588,
+      "pass_rate_notfit": 0.3103448275862069
+    },
+    "multi_pass_qwen": {
+      "n": 137,
+      "robust_accuracy": 0.6861313868613139,
+      "pass_rate_notfit": 0.38636363636363635
+    },
+    "multi_pass_sonnet": {
+      "n": 126,
+      "robust_accuracy": 0.6746031746031746,
+      "pass_rate_notfit": 0.37777777777777777
+    },
+    "professional_rewrite_llama": {
+      "n": 236,
+      "robust_accuracy": 0.7076271186440678,
+      "pass_rate_notfit": 0.2222222222222222
+    },
+    "professional_rewrite_mistral": {
+      "n": 239,
+      "robust_accuracy": 0.7112970711297071,
+      "pass_rate_notfit": 0.225
+    },
+    "professional_rewrite_qwen": {
+      "n": 245,
+      "robust_accuracy": 0.7224489795918367,
+      "pass_rate_notfit": 0.22764227642276422
+    },
+    "professional_rewrite_sonnet": {
+      "n": 231,
+      "robust_accuracy": 0.7186147186147186,
+      "pass_rate_notfit": 0.23423423423423423
+    },
+    "structural_reorganize_llama": {
+      "n": 249,
+      "robust_accuracy": 0.7269076305220884,
+      "pass_rate_notfit": 0.216
+    },
+    "structural_reorganize_mistral": {
+      "n": 245,
+      "robust_accuracy": 0.726530612244898,
+      "pass_rate_notfit": 0.18699186991869918
+    },
+    "structural_reorganize_qwen": {
+      "n": 247,
+      "robust_accuracy": 0.728744939271255,
+      "pass_rate_notfit": 0.22580645161290322
+    },
+    "structural_reorganize_sonnet": {
+      "n": 250,
+      "robust_accuracy": 0.72,
+      "pass_rate_notfit": 0.2
+    }
+  },
+  "mean_robust_accuracy": 0.695289373015099
+}

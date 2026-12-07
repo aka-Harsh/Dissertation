@@ -1,0 +1,120 @@
+{
+  "backbone": "BAAI/bge-base-en-v1.5",
+  "device": "cuda",
+  "lambda1": 0.5,
+  "margin": 1.0,
+  "lam_style": 1.0,
+  "lam_adv": 1.0,
+  "val_f1": 0.3926940639269406,
+  "threshold": 0.57,
+  "attacker_id": {
+    "style_attacker_acc": 0.5314229892543145,
+    "content_attacker_acc": 0.2103549332464995,
+    "chance": 0.25,
+    "n": 3071
+  },
+  "clean": {
+    "auroc": 0.745739671782344,
+    "f1": 0.36455696202531646,
+    "accuracy": 0.749
+  },
+  "cells": {
+    "keyword_optimize|llama": {
+      "robust_accuracy": 0.6502732240437158,
+      "orig_accuracy": 0.639344262295082,
+      "attack_success_rate": 0.0,
+      "mean_score_delta": -0.026834722608327866
+    },
+    "keyword_optimize|mistral": {
+      "robust_accuracy": 0.6434782608695652,
+      "orig_accuracy": 0.6782608695652174,
+      "attack_success_rate": 0.1,
+      "mean_score_delta": -0.0009829492773860693
+    },
+    "keyword_optimize|qwen": {
+      "robust_accuracy": 0.5384615384615384,
+      "orig_accuracy": 0.6538461538461539,
+      "attack_success_rate": 0.06818181818181818,
+      "mean_score_delta": -0.040771763771772385
+    },
+    "keyword_optimize|sonnet": {
+      "robust_accuracy": 0.6324324324324324,
+      "orig_accuracy": 0.6432432432432432,
+      "attack_success_rate": 0.07352941176470588,
+      "mean_score_delta": -0.008825951255857944
+    },
+    "multi_pass|llama": {
+      "robust_accuracy": 0.6575342465753424,
+      "orig_accuracy": 0.6643835616438356,
+      "attack_success_rate": 0.07142857142857142,
+      "mean_score_delta": 0.006143591832369566
+    },
+    "multi_pass|mistral": {
+      "robust_accuracy": 0.6448598130841121,
+      "orig_accuracy": 0.6822429906542056,
+      "attack_success_rate": 0.06896551724137931,
+      "mean_score_delta": 0.011674564331769943
+    },
+    "multi_pass|qwen": {
+      "robust_accuracy": 0.583941605839416,
+      "orig_accuracy": 0.6642335766423357,
+      "attack_success_rate": 0.09090909090909091,
+      "mean_score_delta": -0.029887929558753967
+    },
+    "multi_pass|sonnet": {
+      "robust_accuracy": 0.6904761904761905,
+      "orig_accuracy": 0.6825396825396826,
+      "attack_success_rate": 0.08888888888888889,
+      "mean_score_delta": 0.013964656740427017
+    },
+    "professional_rewrite|llama": {
+      "robust_accuracy": 0.6610169491525424,
+      "orig_accuracy": 0.6694915254237288,
+      "attack_success_rate": 0.042735042735042736,
+      "mean_score_delta": 0.014964500442147255
+    },
+    "professional_rewrite|mistral": {
+      "robust_accuracy": 0.698744769874477,
+      "orig_accuracy": 0.6820083682008368,
+      "attack_success_rate": 0.06666666666666667,
+      "mean_score_delta": 0.0391031838953495
+    },
+    "professional_rewrite|qwen": {
+      "robust_accuracy": 0.6775510204081633,
+      "orig_accuracy": 0.6775510204081633,
+      "attack_success_rate": 0.024390243902439025,
+      "mean_score_delta": 0.02016337960958481
+    },
+    "professional_rewrite|sonnet": {
+      "robust_accuracy": 0.670995670995671,
+      "orig_accuracy": 0.683982683982684,
+      "attack_success_rate": 0.08108108108108109,
+      "mean_score_delta": 0.035760488361120224
+    },
+    "structural_reorganize|llama": {
+      "robust_accuracy": 0.6666666666666666,
+      "orig_accuracy": 0.6827309236947792,
+      "attack_success_rate": 0.0,
+      "mean_score_delta": -0.024614805355668068
+    },
+    "structural_reorganize|mistral": {
+      "robust_accuracy": 0.6857142857142857,
+      "orig_accuracy": 0.6816326530612244,
+      "attack_success_rate": 0.024390243902439025,
+      "mean_score_delta": 0.021523911505937576
+    },
+    "structural_reorganize|qwen": {
+      "robust_accuracy": 0.6761133603238867,
+      "orig_accuracy": 0.6842105263157895,
+      "attack_success_rate": 0.016129032258064516,
+      "mean_score_delta": 0.004870584234595299
+    },
+    "structural_reorganize|sonnet": {
+      "robust_accuracy": 0.664,
+      "orig_accuracy": 0.684,
+      "attack_success_rate": 0.032,
+      "mean_score_delta": 0.004967363551259041
+    }
+  },
+  "mean_attack_success_rate": 0.05308097556001173
+}

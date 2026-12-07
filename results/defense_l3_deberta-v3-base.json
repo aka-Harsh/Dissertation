@@ -1,0 +1,120 @@
+{
+  "backbone": "microsoft/deberta-v3-base",
+  "device": "cuda",
+  "lambda1": 0.5,
+  "margin": 1.0,
+  "lam_style": 1.0,
+  "lam_adv": 1.0,
+  "val_f1": 0.31419939577039274,
+  "threshold": 0.61,
+  "attacker_id": {
+    "style_attacker_acc": 0.5047215890589385,
+    "content_attacker_acc": 0.23477694562031912,
+    "chance": 0.25,
+    "n": 3071
+  },
+  "clean": {
+    "auroc": 0.5951259875096042,
+    "f1": 0.2631166797180893,
+    "accuracy": 0.5295
+  },
+  "cells": {
+    "keyword_optimize|llama": {
+      "robust_accuracy": 0.47540983606557374,
+      "orig_accuracy": 0.48633879781420764,
+      "attack_success_rate": 0.027777777777777776,
+      "mean_score_delta": -0.00960580725222826
+    },
+    "keyword_optimize|mistral": {
+      "robust_accuracy": 0.5304347826086957,
+      "orig_accuracy": 0.5304347826086957,
+      "attack_success_rate": 0.1,
+      "mean_score_delta": 0.0159490667283535
+    },
+    "keyword_optimize|qwen": {
+      "robust_accuracy": 0.5,
+      "orig_accuracy": 0.5076923076923077,
+      "attack_success_rate": 0.045454545454545456,
+      "mean_score_delta": -0.006739516742527485
+    },
+    "keyword_optimize|sonnet": {
+      "robust_accuracy": 0.518918918918919,
+      "orig_accuracy": 0.5081081081081081,
+      "attack_success_rate": 0.014705882352941176,
+      "mean_score_delta": 0.018041174858808517
+    },
+    "multi_pass|llama": {
+      "robust_accuracy": 0.4931506849315068,
+      "orig_accuracy": 0.4931506849315068,
+      "attack_success_rate": 0.05357142857142857,
+      "mean_score_delta": 0.011356385424733162
+    },
+    "multi_pass|mistral": {
+      "robust_accuracy": 0.48598130841121495,
+      "orig_accuracy": 0.514018691588785,
+      "attack_success_rate": 0.034482758620689655,
+      "mean_score_delta": 0.008959830738604069
+    },
+    "multi_pass|qwen": {
+      "robust_accuracy": 0.48175182481751827,
+      "orig_accuracy": 0.5182481751824818,
+      "attack_success_rate": 0.045454545454545456,
+      "mean_score_delta": -0.0004398015735205263
+    },
+    "multi_pass|sonnet": {
+      "robust_accuracy": 0.5634920634920635,
+      "orig_accuracy": 0.5476190476190477,
+      "attack_success_rate": 0.044444444444444446,
+      "mean_score_delta": 0.021956579759716988
+    },
+    "professional_rewrite|llama": {
+      "robust_accuracy": 0.4830508474576271,
+      "orig_accuracy": 0.4872881355932203,
+      "attack_success_rate": 0.042735042735042736,
+      "mean_score_delta": 0.004805152770131826
+    },
+    "professional_rewrite|mistral": {
+      "robust_accuracy": 0.48535564853556484,
+      "orig_accuracy": 0.48535564853556484,
+      "attack_success_rate": 0.03333333333333333,
+      "mean_score_delta": 0.0004848437674809247
+    },
+    "professional_rewrite|qwen": {
+      "robust_accuracy": 0.4775510204081633,
+      "orig_accuracy": 0.4857142857142857,
+      "attack_success_rate": 0.024390243902439025,
+      "mean_score_delta": 0.00023082458938006312
+    },
+    "professional_rewrite|sonnet": {
+      "robust_accuracy": 0.4458874458874459,
+      "orig_accuracy": 0.47619047619047616,
+      "attack_success_rate": 0.05405405405405406,
+      "mean_score_delta": 0.009422045201063156
+    },
+    "structural_reorganize|llama": {
+      "robust_accuracy": 0.4859437751004016,
+      "orig_accuracy": 0.4859437751004016,
+      "attack_success_rate": 0.016,
+      "mean_score_delta": 0.004114101175218821
+    },
+    "structural_reorganize|mistral": {
+      "robust_accuracy": 0.5020408163265306,
+      "orig_accuracy": 0.4897959183673469,
+      "attack_success_rate": 0.032520325203252036,
+      "mean_score_delta": 0.015407562255859375
+    },
+    "structural_reorganize|qwen": {
+      "robust_accuracy": 0.47368421052631576,
+      "orig_accuracy": 0.4898785425101215,
+      "attack_success_rate": 0.008064516129032258,
+      "mean_score_delta": -0.002762244548648596
+    },
+    "structural_reorganize|sonnet": {
+      "robust_accuracy": 0.488,
+      "orig_accuracy": 0.488,
+      "attack_success_rate": 0.008,
+      "mean_score_delta": 0.00040622352389618754
+    }
+  },
+  "mean_attack_success_rate": 0.03656180612709537
+}

@@ -1,0 +1,1655 @@
+{
+  "backbone": "BAAI/bge-base-en-v1.5",
+  "configs": [
+    {
+      "lambda1": 0.0,
+      "margin": 0.5,
+      "val_f1": 0.5050505050505051,
+      "threshold": 0.4799999999999999,
+      "clean": {
+        "auroc": 0.8248958586435684,
+        "f1": 0.46467391304347827,
+        "accuracy": 0.803
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6994535519125683,
+          "orig_accuracy": 0.7158469945355191,
+          "attack_success_rate": 0.18055555555555555,
+          "mean_score_delta": 0.08644251525402069
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.7217391304347827,
+          "orig_accuracy": 0.7391304347826086,
+          "attack_success_rate": 0.175,
+          "mean_score_delta": 0.06610137969255447
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6692307692307692,
+          "orig_accuracy": 0.7076923076923077,
+          "attack_success_rate": 0.29545454545454547,
+          "mean_score_delta": 0.09523630887269974
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.7135135135135136,
+          "orig_accuracy": 0.7297297297297297,
+          "attack_success_rate": 0.25,
+          "mean_score_delta": 0.1191883534193039
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.7191780821917808,
+          "orig_accuracy": 0.7534246575342466,
+          "attack_success_rate": 0.19642857142857142,
+          "mean_score_delta": 0.1011756956577301
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7383177570093458,
+          "orig_accuracy": 0.7383177570093458,
+          "attack_success_rate": 0.20689655172413793,
+          "mean_score_delta": 0.09463807940483093
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6934306569343066,
+          "orig_accuracy": 0.7299270072992701,
+          "attack_success_rate": 0.3181818181818182,
+          "mean_score_delta": 0.0914074182510376
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7222222222222222,
+          "orig_accuracy": 0.746031746031746,
+          "attack_success_rate": 0.2,
+          "mean_score_delta": 0.10140282660722733
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7627118644067796,
+          "orig_accuracy": 0.7584745762711864,
+          "attack_success_rate": 0.05128205128205128,
+          "mean_score_delta": 0.04551687091588974
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7698744769874477,
+          "orig_accuracy": 0.7740585774058577,
+          "attack_success_rate": 0.09166666666666666,
+          "mean_score_delta": 0.037147391587495804
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7714285714285715,
+          "orig_accuracy": 0.7673469387755102,
+          "attack_success_rate": 0.08130081300813008,
+          "mean_score_delta": 0.04454905539751053
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7489177489177489,
+          "orig_accuracy": 0.7705627705627706,
+          "attack_success_rate": 0.09009009009009009,
+          "mean_score_delta": 0.05046159029006958
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7269076305220884,
+          "orig_accuracy": 0.7710843373493976,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": -0.0047377911396324635
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7591836734693878,
+          "orig_accuracy": 0.7714285714285715,
+          "attack_success_rate": 0.06504065040650407,
+          "mean_score_delta": 0.0074784355238080025
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.757085020242915,
+          "orig_accuracy": 0.7732793522267206,
+          "attack_success_rate": 0.04838709677419355,
+          "mean_score_delta": 0.009952086955308914
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.776,
+          "orig_accuracy": 0.772,
+          "attack_success_rate": 0.04,
+          "mean_score_delta": 0.007107479963451624
+        }
+      },
+      "mean_attack_success_rate": 0.1451427756607665
+    },
+    {
+      "lambda1": 0.0,
+      "margin": 1.0,
+      "val_f1": 0.5050505050505051,
+      "threshold": 0.4799999999999999,
+      "clean": {
+        "auroc": 0.8248958586435684,
+        "f1": 0.46467391304347827,
+        "accuracy": 0.803
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6994535519125683,
+          "orig_accuracy": 0.7158469945355191,
+          "attack_success_rate": 0.18055555555555555,
+          "mean_score_delta": 0.08644251525402069
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.7217391304347827,
+          "orig_accuracy": 0.7391304347826086,
+          "attack_success_rate": 0.175,
+          "mean_score_delta": 0.06610137969255447
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6692307692307692,
+          "orig_accuracy": 0.7076923076923077,
+          "attack_success_rate": 0.29545454545454547,
+          "mean_score_delta": 0.09523630887269974
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.7135135135135136,
+          "orig_accuracy": 0.7297297297297297,
+          "attack_success_rate": 0.25,
+          "mean_score_delta": 0.1191883534193039
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.7191780821917808,
+          "orig_accuracy": 0.7534246575342466,
+          "attack_success_rate": 0.19642857142857142,
+          "mean_score_delta": 0.1011756956577301
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7383177570093458,
+          "orig_accuracy": 0.7383177570093458,
+          "attack_success_rate": 0.20689655172413793,
+          "mean_score_delta": 0.09463807940483093
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6934306569343066,
+          "orig_accuracy": 0.7299270072992701,
+          "attack_success_rate": 0.3181818181818182,
+          "mean_score_delta": 0.0914074182510376
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7222222222222222,
+          "orig_accuracy": 0.746031746031746,
+          "attack_success_rate": 0.2,
+          "mean_score_delta": 0.10140282660722733
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7627118644067796,
+          "orig_accuracy": 0.7584745762711864,
+          "attack_success_rate": 0.05128205128205128,
+          "mean_score_delta": 0.04551687091588974
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7698744769874477,
+          "orig_accuracy": 0.7740585774058577,
+          "attack_success_rate": 0.09166666666666666,
+          "mean_score_delta": 0.037147391587495804
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7714285714285715,
+          "orig_accuracy": 0.7673469387755102,
+          "attack_success_rate": 0.08130081300813008,
+          "mean_score_delta": 0.04454905539751053
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7489177489177489,
+          "orig_accuracy": 0.7705627705627706,
+          "attack_success_rate": 0.09009009009009009,
+          "mean_score_delta": 0.05046159029006958
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7269076305220884,
+          "orig_accuracy": 0.7710843373493976,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": -0.0047377911396324635
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7591836734693878,
+          "orig_accuracy": 0.7714285714285715,
+          "attack_success_rate": 0.06504065040650407,
+          "mean_score_delta": 0.0074784355238080025
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.757085020242915,
+          "orig_accuracy": 0.7732793522267206,
+          "attack_success_rate": 0.04838709677419355,
+          "mean_score_delta": 0.009952086955308914
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.776,
+          "orig_accuracy": 0.772,
+          "attack_success_rate": 0.04,
+          "mean_score_delta": 0.007107479963451624
+        }
+      },
+      "mean_attack_success_rate": 0.1451427756607665
+    },
+    {
+      "lambda1": 0.0,
+      "margin": 2.0,
+      "val_f1": 0.5050505050505051,
+      "threshold": 0.4799999999999999,
+      "clean": {
+        "auroc": 0.8248958586435684,
+        "f1": 0.46467391304347827,
+        "accuracy": 0.803
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6994535519125683,
+          "orig_accuracy": 0.7158469945355191,
+          "attack_success_rate": 0.18055555555555555,
+          "mean_score_delta": 0.08644251525402069
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.7217391304347827,
+          "orig_accuracy": 0.7391304347826086,
+          "attack_success_rate": 0.175,
+          "mean_score_delta": 0.06610137969255447
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6692307692307692,
+          "orig_accuracy": 0.7076923076923077,
+          "attack_success_rate": 0.29545454545454547,
+          "mean_score_delta": 0.09523630887269974
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.7135135135135136,
+          "orig_accuracy": 0.7297297297297297,
+          "attack_success_rate": 0.25,
+          "mean_score_delta": 0.1191883534193039
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.7191780821917808,
+          "orig_accuracy": 0.7534246575342466,
+          "attack_success_rate": 0.19642857142857142,
+          "mean_score_delta": 0.1011756956577301
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7383177570093458,
+          "orig_accuracy": 0.7383177570093458,
+          "attack_success_rate": 0.20689655172413793,
+          "mean_score_delta": 0.09463807940483093
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6934306569343066,
+          "orig_accuracy": 0.7299270072992701,
+          "attack_success_rate": 0.3181818181818182,
+          "mean_score_delta": 0.0914074182510376
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7222222222222222,
+          "orig_accuracy": 0.746031746031746,
+          "attack_success_rate": 0.2,
+          "mean_score_delta": 0.10140282660722733
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7627118644067796,
+          "orig_accuracy": 0.7584745762711864,
+          "attack_success_rate": 0.05128205128205128,
+          "mean_score_delta": 0.04551687091588974
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7698744769874477,
+          "orig_accuracy": 0.7740585774058577,
+          "attack_success_rate": 0.09166666666666666,
+          "mean_score_delta": 0.037147391587495804
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7714285714285715,
+          "orig_accuracy": 0.7673469387755102,
+          "attack_success_rate": 0.08130081300813008,
+          "mean_score_delta": 0.04454905539751053
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7489177489177489,
+          "orig_accuracy": 0.7705627705627706,
+          "attack_success_rate": 0.09009009009009009,
+          "mean_score_delta": 0.05046159029006958
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7269076305220884,
+          "orig_accuracy": 0.7710843373493976,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": -0.0047377911396324635
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7591836734693878,
+          "orig_accuracy": 0.7714285714285715,
+          "attack_success_rate": 0.06504065040650407,
+          "mean_score_delta": 0.0074784355238080025
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.757085020242915,
+          "orig_accuracy": 0.7732793522267206,
+          "attack_success_rate": 0.04838709677419355,
+          "mean_score_delta": 0.009952086955308914
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.776,
+          "orig_accuracy": 0.772,
+          "attack_success_rate": 0.04,
+          "mean_score_delta": 0.007107479963451624
+        }
+      },
+      "mean_attack_success_rate": 0.1451427756607665
+    },
+    {
+      "lambda1": 0.1,
+      "margin": 0.5,
+      "val_f1": 0.5136612021857924,
+      "threshold": 0.13,
+      "clean": {
+        "auroc": 0.8107221270010135,
+        "f1": 0.4287652645861601,
+        "accuracy": 0.7895
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6229508196721312,
+          "orig_accuracy": 0.6721311475409836,
+          "attack_success_rate": 0.1388888888888889,
+          "mean_score_delta": 0.036423906683921814
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6608695652173913,
+          "orig_accuracy": 0.6608695652173913,
+          "attack_success_rate": 0.025,
+          "mean_score_delta": -0.012967285700142384
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6,
+          "orig_accuracy": 0.6307692307692307,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": -0.001193389529362321
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6864864864864865,
+          "orig_accuracy": 0.6756756756756757,
+          "attack_success_rate": 0.11764705882352941,
+          "mean_score_delta": 0.061172306537628174
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.636986301369863,
+          "orig_accuracy": 0.6986301369863014,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.020421739667654037
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.719626168224299,
+          "orig_accuracy": 0.6728971962616822,
+          "attack_success_rate": 0.10344827586206896,
+          "mean_score_delta": 0.025871140882372856
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6715328467153284,
+          "orig_accuracy": 0.656934306569343,
+          "attack_success_rate": 0.11363636363636363,
+          "mean_score_delta": 0.014967601746320724
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.6984126984126984,
+          "orig_accuracy": 0.6587301587301587,
+          "attack_success_rate": 0.1111111111111111,
+          "mean_score_delta": 0.04900426045060158
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7330508474576272,
+          "orig_accuracy": 0.7203389830508474,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": -0.003956831060349941
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7196652719665272,
+          "orig_accuracy": 0.7238493723849372,
+          "attack_success_rate": 0.058333333333333334,
+          "mean_score_delta": -0.013066437095403671
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.726530612244898,
+          "orig_accuracy": 0.726530612244898,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": 0.010827484540641308
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7056277056277056,
+          "orig_accuracy": 0.7186147186147186,
+          "attack_success_rate": 0.07207207207207207,
+          "mean_score_delta": 0.007273958995938301
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7028112449799196,
+          "orig_accuracy": 0.7269076305220884,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": -0.041830260306596756
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7224489795918367,
+          "orig_accuracy": 0.7306122448979592,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": -0.003657926106825471
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.708502024291498,
+          "orig_accuracy": 0.728744939271255,
+          "attack_success_rate": 0.06451612903225806,
+          "mean_score_delta": 0.0005528328474611044
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.732,
+          "orig_accuracy": 0.728,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": -0.0007592733018100262
+        }
+      },
+      "mean_attack_success_rate": 0.07737829530415218
+    },
+    {
+      "lambda1": 0.1,
+      "margin": 1.0,
+      "val_f1": 0.49760765550239233,
+      "threshold": 0.42999999999999994,
+      "clean": {
+        "auroc": 0.8102230365277312,
+        "f1": 0.4533678756476684,
+        "accuracy": 0.789
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6885245901639344,
+          "orig_accuracy": 0.6994535519125683,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.020319778472185135
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6956521739130435,
+          "orig_accuracy": 0.7217391304347827,
+          "attack_success_rate": 0.1,
+          "mean_score_delta": -0.0055838217958807945
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6307692307692307,
+          "orig_accuracy": 0.7,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.0017582237487658858
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.7027027027027027,
+          "orig_accuracy": 0.7189189189189189,
+          "attack_success_rate": 0.14705882352941177,
+          "mean_score_delta": 0.045562271028757095
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6986301369863014,
+          "orig_accuracy": 0.7328767123287672,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.041440680623054504
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7009345794392523,
+          "orig_accuracy": 0.7570093457943925,
+          "attack_success_rate": 0.13793103448275862,
+          "mean_score_delta": 0.009981270879507065
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6642335766423357,
+          "orig_accuracy": 0.7153284671532847,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": -0.00048118678387254477
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7380952380952381,
+          "orig_accuracy": 0.7222222222222222,
+          "attack_success_rate": 0.08888888888888889,
+          "mean_score_delta": 0.037514034658670425
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7330508474576272,
+          "orig_accuracy": 0.7457627118644068,
+          "attack_success_rate": 0.03418803418803419,
+          "mean_score_delta": 0.004079443868249655
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7489539748953975,
+          "orig_accuracy": 0.7573221757322176,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": -0.003611185820773244
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7428571428571429,
+          "orig_accuracy": 0.7551020408163265,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": 0.015804661437869072
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7402597402597403,
+          "orig_accuracy": 0.7575757575757576,
+          "attack_success_rate": 0.07207207207207207,
+          "mean_score_delta": 0.012471236288547516
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7389558232931727,
+          "orig_accuracy": 0.7550200803212851,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": -0.02997697703540325
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7755102040816326,
+          "orig_accuracy": 0.7591836734693878,
+          "attack_success_rate": 0.04878048780487805,
+          "mean_score_delta": -0.004791515413671732
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7489878542510121,
+          "orig_accuracy": 0.757085020242915,
+          "attack_success_rate": 0.016129032258064516,
+          "mean_score_delta": 0.0041152057237923145
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.76,
+          "orig_accuracy": 0.756,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": 0.006716306321322918
+        }
+      },
+      "mean_attack_success_rate": 0.08515084298652154
+    },
+    {
+      "lambda1": 0.1,
+      "margin": 2.0,
+      "val_f1": 0.5251396648044693,
+      "threshold": 0.4599999999999999,
+      "clean": {
+        "auroc": 0.8217524642592119,
+        "f1": 0.4417910447761194,
+        "accuracy": 0.813
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6666666666666666,
+          "orig_accuracy": 0.6775956284153005,
+          "attack_success_rate": 0.1388888888888889,
+          "mean_score_delta": 0.04044036567211151
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6695652173913044,
+          "orig_accuracy": 0.6608695652173913,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": -0.0036212916020303965
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6461538461538462,
+          "orig_accuracy": 0.6615384615384615,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.04044295847415924
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6918918918918919,
+          "orig_accuracy": 0.6918918918918919,
+          "attack_success_rate": 0.14705882352941177,
+          "mean_score_delta": 0.06354904919862747
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6986301369863014,
+          "orig_accuracy": 0.726027397260274,
+          "attack_success_rate": 0.14285714285714285,
+          "mean_score_delta": 0.05294957756996155
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.719626168224299,
+          "orig_accuracy": 0.7009345794392523,
+          "attack_success_rate": 0.10344827586206896,
+          "mean_score_delta": 0.04457460343837738
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6788321167883211,
+          "orig_accuracy": 0.6715328467153284,
+          "attack_success_rate": 0.11363636363636363,
+          "mean_score_delta": 0.023976225405931473
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7380952380952381,
+          "orig_accuracy": 0.6746031746031746,
+          "attack_success_rate": 0.08888888888888889,
+          "mean_score_delta": 0.049206074327230453
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7245762711864406,
+          "orig_accuracy": 0.7372881355932204,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": 0.004381569102406502
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7405857740585774,
+          "orig_accuracy": 0.7489539748953975,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": -0.001645008334890008
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7714285714285715,
+          "orig_accuracy": 0.7428571428571429,
+          "attack_success_rate": 0.04065040650406504,
+          "mean_score_delta": 0.009823913685977459
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7402597402597403,
+          "orig_accuracy": 0.7359307359307359,
+          "attack_success_rate": 0.06306306306306306,
+          "mean_score_delta": 0.010854026302695274
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7349397590361446,
+          "orig_accuracy": 0.7429718875502008,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": -0.031017452478408813
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7387755102040816,
+          "orig_accuracy": 0.746938775510204,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": -0.014267783612012863
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7449392712550608,
+          "orig_accuracy": 0.7449392712550608,
+          "attack_success_rate": 0.056451612903225805,
+          "mean_score_delta": 0.0064443498849868774
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.76,
+          "orig_accuracy": 0.744,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": 0.009972200728952885
+        }
+      },
+      "mean_attack_success_rate": 0.08397999919154761
+    },
+    {
+      "lambda1": 0.3,
+      "margin": 0.5,
+      "val_f1": 0.5113636363636364,
+      "threshold": 0.73,
+      "clean": {
+        "auroc": 0.8145397313229618,
+        "f1": 0.45045045045045046,
+        "accuracy": 0.817
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6775956284153005,
+          "orig_accuracy": 0.6721311475409836,
+          "attack_success_rate": 0.06944444444444445,
+          "mean_score_delta": 0.02717994712293148
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.7043478260869566,
+          "orig_accuracy": 0.6782608695652174,
+          "attack_success_rate": 0.025,
+          "mean_score_delta": 0.018384041264653206
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6076923076923076,
+          "orig_accuracy": 0.6615384615384615,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.02987445332109928
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6918918918918919,
+          "orig_accuracy": 0.6918918918918919,
+          "attack_success_rate": 0.11764705882352941,
+          "mean_score_delta": 0.04487233981490135
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.684931506849315,
+          "orig_accuracy": 0.7123287671232876,
+          "attack_success_rate": 0.10714285714285714,
+          "mean_score_delta": 0.05747232213616371
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6635514018691588,
+          "orig_accuracy": 0.7102803738317757,
+          "attack_success_rate": 0.13793103448275862,
+          "mean_score_delta": 0.05599801242351532
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6642335766423357,
+          "orig_accuracy": 0.6861313868613139,
+          "attack_success_rate": 0.11363636363636363,
+          "mean_score_delta": 0.015886692330241203
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7380952380952381,
+          "orig_accuracy": 0.6904761904761905,
+          "attack_success_rate": 0.06666666666666667,
+          "mean_score_delta": 0.04522671550512314
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.75,
+          "orig_accuracy": 0.7288135593220338,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": 0.014248914085328579
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7154811715481172,
+          "orig_accuracy": 0.7322175732217573,
+          "attack_success_rate": 0.058333333333333334,
+          "mean_score_delta": 0.0196058452129364
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7306122448979592,
+          "orig_accuracy": 0.7346938775510204,
+          "attack_success_rate": 0.04878048780487805,
+          "mean_score_delta": 0.013262285850942135
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7229437229437229,
+          "orig_accuracy": 0.7402597402597403,
+          "attack_success_rate": 0.07207207207207207,
+          "mean_score_delta": 0.023774830624461174
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7269076305220884,
+          "orig_accuracy": 0.7389558232931727,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": -0.019189046695828438
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7224489795918367,
+          "orig_accuracy": 0.7387755102040816,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": 0.000726571015547961
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7449392712550608,
+          "orig_accuracy": 0.7408906882591093,
+          "attack_success_rate": 0.024193548387096774,
+          "mean_score_delta": 0.009266605600714684
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.736,
+          "orig_accuracy": 0.74,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": 0.007782157976180315
+        }
+      },
+      "mean_attack_success_rate": 0.07172402423285269
+    },
+    {
+      "lambda1": 0.3,
+      "margin": 1.0,
+      "val_f1": 0.5308641975308642,
+      "threshold": 0.7999999999999999,
+      "clean": {
+        "auroc": 0.8162449571066762,
+        "f1": 0.45806451612903226,
+        "accuracy": 0.832
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6229508196721312,
+          "orig_accuracy": 0.6721311475409836,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.04432190582156181
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6347826086956522,
+          "orig_accuracy": 0.6695652173913044,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": 0.010400892235338688
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6153846153846154,
+          "orig_accuracy": 0.6615384615384615,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.06157010793685913
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6648648648648648,
+          "orig_accuracy": 0.6918918918918919,
+          "attack_success_rate": 0.1323529411764706,
+          "mean_score_delta": 0.06018500402569771
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6712328767123288,
+          "orig_accuracy": 0.7191780821917808,
+          "attack_success_rate": 0.08928571428571429,
+          "mean_score_delta": 0.048735179007053375
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6635514018691588,
+          "orig_accuracy": 0.6915887850467289,
+          "attack_success_rate": 0.13793103448275862,
+          "mean_score_delta": 0.029933836311101913
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6496350364963503,
+          "orig_accuracy": 0.6861313868613139,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": 0.03526321426033974
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.6666666666666666,
+          "orig_accuracy": 0.6746031746031746,
+          "attack_success_rate": 0.13333333333333333,
+          "mean_score_delta": 0.0391262024641037
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7033898305084746,
+          "orig_accuracy": 0.7372881355932204,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": -0.0010972190648317337
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7196652719665272,
+          "orig_accuracy": 0.7405857740585774,
+          "attack_success_rate": 0.041666666666666664,
+          "mean_score_delta": -0.004248850513249636
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7142857142857143,
+          "orig_accuracy": 0.7428571428571429,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": 0.011632253415882587
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.70995670995671,
+          "orig_accuracy": 0.7445887445887446,
+          "attack_success_rate": 0.06306306306306306,
+          "mean_score_delta": -0.0008124905289150774
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.6987951807228916,
+          "orig_accuracy": 0.7429718875502008,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": -0.021983372047543526
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7061224489795919,
+          "orig_accuracy": 0.746938775510204,
+          "attack_success_rate": 0.06504065040650407,
+          "mean_score_delta": -0.011376770213246346
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7408906882591093,
+          "orig_accuracy": 0.7449392712550608,
+          "attack_success_rate": 0.016129032258064516,
+          "mean_score_delta": 0.009786083362996578
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.72,
+          "orig_accuracy": 0.744,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": 0.004599274136126041
+        }
+      },
+      "mean_attack_success_rate": 0.08261891206049089
+    },
+    {
+      "lambda1": 0.3,
+      "margin": 2.0,
+      "val_f1": 0.5227272727272727,
+      "threshold": 0.42999999999999994,
+      "clean": {
+        "auroc": 0.8164901243567096,
+        "f1": 0.4613050075872534,
+        "accuracy": 0.8225
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6830601092896175,
+          "orig_accuracy": 0.6830601092896175,
+          "attack_success_rate": 0.1111111111111111,
+          "mean_score_delta": 0.01769401505589485
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6173913043478261,
+          "orig_accuracy": 0.6782608695652174,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": -0.03368670865893364
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.5769230769230769,
+          "orig_accuracy": 0.676923076923077,
+          "attack_success_rate": 0.18181818181818182,
+          "mean_score_delta": -0.007771213073283434
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6756756756756757,
+          "orig_accuracy": 0.6972972972972973,
+          "attack_success_rate": 0.11764705882352941,
+          "mean_score_delta": 0.0443296805024147
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6575342465753424,
+          "orig_accuracy": 0.7191780821917808,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.00010696910612750798
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6635514018691588,
+          "orig_accuracy": 0.7102803738317757,
+          "attack_success_rate": 0.06896551724137931,
+          "mean_score_delta": -0.004572826437652111
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6277372262773723,
+          "orig_accuracy": 0.6934306569343066,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": -0.010471361689269543
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7063492063492064,
+          "orig_accuracy": 0.6904761904761905,
+          "attack_success_rate": 0.08888888888888889,
+          "mean_score_delta": 0.010650977492332458
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7161016949152542,
+          "orig_accuracy": 0.7415254237288136,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": -0.02255629003047943
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7280334728033473,
+          "orig_accuracy": 0.7489539748953975,
+          "attack_success_rate": 0.03333333333333333,
+          "mean_score_delta": -0.03221689537167549
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7346938775510204,
+          "orig_accuracy": 0.746938775510204,
+          "attack_success_rate": 0.032520325203252036,
+          "mean_score_delta": 0.0037077723536640406
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7272727272727273,
+          "orig_accuracy": 0.7402597402597403,
+          "attack_success_rate": 0.06306306306306306,
+          "mean_score_delta": -0.0181609857827425
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7188755020080321,
+          "orig_accuracy": 0.7469879518072289,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": -0.04042843356728554
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7510204081632653,
+          "orig_accuracy": 0.7510204081632653,
+          "attack_success_rate": 0.032520325203252036,
+          "mean_score_delta": -0.025953881442546844
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7449392712550608,
+          "orig_accuracy": 0.7489878542510121,
+          "attack_success_rate": 0.024193548387096774,
+          "mean_score_delta": 0.004582634195685387
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.768,
+          "orig_accuracy": 0.748,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": 0.0073801809921860695
+        }
+      },
+      "mean_attack_success_rate": 0.07382250201073542
+    },
+    {
+      "lambda1": 0.5,
+      "margin": 0.5,
+      "val_f1": 0.5108695652173914,
+      "threshold": 0.6799999999999999,
+      "clean": {
+        "auroc": 0.7993021489347265,
+        "f1": 0.46397694524495675,
+        "accuracy": 0.814
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6830601092896175,
+          "orig_accuracy": 0.6885245901639344,
+          "attack_success_rate": 0.09722222222222222,
+          "mean_score_delta": 0.01641424000263214
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6782608695652174,
+          "orig_accuracy": 0.7130434782608696,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": 0.0012986152432858944
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.5923076923076923,
+          "orig_accuracy": 0.6846153846153846,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.0048406654968857765
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6972972972972973,
+          "orig_accuracy": 0.7135135135135136,
+          "attack_success_rate": 0.14705882352941177,
+          "mean_score_delta": 0.04497776925563812
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.684931506849315,
+          "orig_accuracy": 0.7397260273972602,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.03940533101558685
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6635514018691588,
+          "orig_accuracy": 0.7289719626168224,
+          "attack_success_rate": 0.13793103448275862,
+          "mean_score_delta": 0.01993509940803051
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.656934306569343,
+          "orig_accuracy": 0.7226277372262774,
+          "attack_success_rate": 0.11363636363636363,
+          "mean_score_delta": 0.0007869586115702987
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.746031746031746,
+          "orig_accuracy": 0.7142857142857143,
+          "attack_success_rate": 0.08888888888888889,
+          "mean_score_delta": 0.040692854672670364
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.75,
+          "orig_accuracy": 0.7457627118644068,
+          "attack_success_rate": 0.06837606837606838,
+          "mean_score_delta": 0.010042324662208557
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7280334728033473,
+          "orig_accuracy": 0.7531380753138075,
+          "attack_success_rate": 0.06666666666666667,
+          "mean_score_delta": 0.011871108785271645
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7306122448979592,
+          "orig_accuracy": 0.7510204081632653,
+          "attack_success_rate": 0.08130081300813008,
+          "mean_score_delta": 0.022841263562440872
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7359307359307359,
+          "orig_accuracy": 0.7532467532467533,
+          "attack_success_rate": 0.0990990990990991,
+          "mean_score_delta": 0.034897830337285995
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7269076305220884,
+          "orig_accuracy": 0.751004016064257,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": -0.03636505454778671
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7428571428571429,
+          "orig_accuracy": 0.7551020408163265,
+          "attack_success_rate": 0.04878048780487805,
+          "mean_score_delta": -0.0064516630955040455
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7327935222672065,
+          "orig_accuracy": 0.7530364372469636,
+          "attack_success_rate": 0.056451612903225805,
+          "mean_score_delta": 0.009884195402264595
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.732,
+          "orig_accuracy": 0.752,
+          "attack_success_rate": 0.048,
+          "mean_score_delta": 0.006321974564343691
+        }
+      },
+      "mean_attack_success_rate": 0.0897814368567889
+    },
+    {
+      "lambda1": 0.5,
+      "margin": 1.0,
+      "val_f1": 0.5,
+      "threshold": 0.5299999999999999,
+      "clean": {
+        "auroc": 0.8048709478997704,
+        "f1": 0.44321329639889195,
+        "accuracy": 0.799
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6666666666666666,
+          "orig_accuracy": 0.6721311475409836,
+          "attack_success_rate": 0.09722222222222222,
+          "mean_score_delta": 0.019583605229854584
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.7043478260869566,
+          "orig_accuracy": 0.6869565217391305,
+          "attack_success_rate": 0.025,
+          "mean_score_delta": -0.005005803424865007
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6153846153846154,
+          "orig_accuracy": 0.6538461538461539,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": -0.006870283745229244
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6756756756756757,
+          "orig_accuracy": 0.6918918918918919,
+          "attack_success_rate": 0.16176470588235295,
+          "mean_score_delta": 0.04410438984632492
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6712328767123288,
+          "orig_accuracy": 0.7123287671232876,
+          "attack_success_rate": 0.08928571428571429,
+          "mean_score_delta": 0.032736070454120636
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7102803738317757,
+          "orig_accuracy": 0.7289719626168224,
+          "attack_success_rate": 0.06896551724137931,
+          "mean_score_delta": 0.027424730360507965
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6642335766423357,
+          "orig_accuracy": 0.6934306569343066,
+          "attack_success_rate": 0.11363636363636363,
+          "mean_score_delta": 0.006605911068618298
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.753968253968254,
+          "orig_accuracy": 0.7063492063492064,
+          "attack_success_rate": 0.06666666666666667,
+          "mean_score_delta": 0.03435540571808815
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7330508474576272,
+          "orig_accuracy": 0.7245762711864406,
+          "attack_success_rate": 0.05982905982905983,
+          "mean_score_delta": 0.019550476223230362
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7405857740585774,
+          "orig_accuracy": 0.7405857740585774,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": 0.021574271842837334
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.746938775510204,
+          "orig_accuracy": 0.7346938775510204,
+          "attack_success_rate": 0.056910569105691054,
+          "mean_score_delta": 0.026629937812685966
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7532467532467533,
+          "orig_accuracy": 0.7359307359307359,
+          "attack_success_rate": 0.04504504504504504,
+          "mean_score_delta": 0.026675745844841003
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.714859437751004,
+          "orig_accuracy": 0.7349397590361446,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": -0.03191717341542244
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7551020408163265,
+          "orig_accuracy": 0.7428571428571429,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": -0.008623792789876461
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7165991902834008,
+          "orig_accuracy": 0.7368421052631579,
+          "attack_success_rate": 0.04838709677419355,
+          "mean_score_delta": 0.008949272334575653
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.744,
+          "orig_accuracy": 0.736,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": 0.006727144587785006
+        }
+      },
+      "mean_attack_success_rate": 0.07027917755967275
+    },
+    {
+      "lambda1": 0.5,
+      "margin": 2.0,
+      "val_f1": 0.519774011299435,
+      "threshold": 0.7499999999999999,
+      "clean": {
+        "auroc": 0.8023711175467514,
+        "f1": 0.4484304932735426,
+        "accuracy": 0.8155
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6612021857923497,
+          "orig_accuracy": 0.6885245901639344,
+          "attack_success_rate": 0.08333333333333333,
+          "mean_score_delta": 0.03780779987573624
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6869565217391305,
+          "orig_accuracy": 0.7217391304347827,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": 0.012538314796984196
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6076923076923076,
+          "orig_accuracy": 0.6846153846153846,
+          "attack_success_rate": 0.20454545454545456,
+          "mean_score_delta": 0.04314303398132324
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6702702702702703,
+          "orig_accuracy": 0.7081081081081081,
+          "attack_success_rate": 0.16176470588235295,
+          "mean_score_delta": 0.06306927651166916
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6917808219178082,
+          "orig_accuracy": 0.726027397260274,
+          "attack_success_rate": 0.10714285714285714,
+          "mean_score_delta": 0.058258820325136185
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6728971962616822,
+          "orig_accuracy": 0.719626168224299,
+          "attack_success_rate": 0.13793103448275862,
+          "mean_score_delta": 0.034719597548246384
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6496350364963503,
+          "orig_accuracy": 0.708029197080292,
+          "attack_success_rate": 0.13636363636363635,
+          "mean_score_delta": 0.026096109300851822
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.753968253968254,
+          "orig_accuracy": 0.7142857142857143,
+          "attack_success_rate": 0.044444444444444446,
+          "mean_score_delta": 0.04953200742602348
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7288135593220338,
+          "orig_accuracy": 0.7372881355932204,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": 0.016690190881490707
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7238493723849372,
+          "orig_accuracy": 0.7489539748953975,
+          "attack_success_rate": 0.058333333333333334,
+          "mean_score_delta": 0.015339083038270473
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7306122448979592,
+          "orig_accuracy": 0.7428571428571429,
+          "attack_success_rate": 0.06504065040650407,
+          "mean_score_delta": 0.024297714233398438
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7142857142857143,
+          "orig_accuracy": 0.7445887445887446,
+          "attack_success_rate": 0.06306306306306306,
+          "mean_score_delta": 0.02808290533721447
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7028112449799196,
+          "orig_accuracy": 0.7429718875502008,
+          "attack_success_rate": 0.032,
+          "mean_score_delta": -0.018466053530573845
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7510204081632653,
+          "orig_accuracy": 0.746938775510204,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": -0.006414527539163828
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7327935222672065,
+          "orig_accuracy": 0.7449392712550608,
+          "attack_success_rate": 0.024193548387096774,
+          "mean_score_delta": 0.009373607113957405
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.732,
+          "orig_accuracy": 0.744,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": 0.00693876575678587
+        }
+      },
+      "mean_attack_success_rate": 0.08026758425139477
+    },
+    {
+      "lambda1": 1.0,
+      "margin": 0.5,
+      "val_f1": 0.5026737967914439,
+      "threshold": 0.63,
+      "clean": {
+        "auroc": 0.7961302976374195,
+        "f1": 0.45,
+        "accuracy": 0.813
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6775956284153005,
+          "orig_accuracy": 0.639344262295082,
+          "attack_success_rate": 0.041666666666666664,
+          "mean_score_delta": -0.000588989001698792
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6956521739130435,
+          "orig_accuracy": 0.6434782608695652,
+          "attack_success_rate": 0.0,
+          "mean_score_delta": -0.014959639869630337
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.5769230769230769,
+          "orig_accuracy": 0.6461538461538462,
+          "attack_success_rate": 0.06818181818181818,
+          "mean_score_delta": -0.042116422206163406
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6594594594594595,
+          "orig_accuracy": 0.6594594594594595,
+          "attack_success_rate": 0.058823529411764705,
+          "mean_score_delta": 0.010900963097810745
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6986301369863014,
+          "orig_accuracy": 0.678082191780822,
+          "attack_success_rate": 0.03571428571428571,
+          "mean_score_delta": 0.002863160567358136
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.7102803738317757,
+          "orig_accuracy": 0.6635514018691588,
+          "attack_success_rate": 0.0,
+          "mean_score_delta": -0.004888908471912146
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6204379562043796,
+          "orig_accuracy": 0.6423357664233577,
+          "attack_success_rate": 0.022727272727272728,
+          "mean_score_delta": -0.05059943348169327
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.6984126984126984,
+          "orig_accuracy": 0.6587301587301587,
+          "attack_success_rate": 0.022222222222222223,
+          "mean_score_delta": -0.0016743068117648363
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.7415254237288136,
+          "orig_accuracy": 0.6991525423728814,
+          "attack_success_rate": 0.017094017094017096,
+          "mean_score_delta": -0.017820049077272415
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7238493723849372,
+          "orig_accuracy": 0.7071129707112971,
+          "attack_success_rate": 0.03333333333333333,
+          "mean_score_delta": -0.010963465087115765
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.710204081632653,
+          "orig_accuracy": 0.7061224489795919,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": -0.0014951139455661178
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7229437229437229,
+          "orig_accuracy": 0.7056277056277056,
+          "attack_success_rate": 0.018018018018018018,
+          "mean_score_delta": -0.009122686460614204
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7188755020080321,
+          "orig_accuracy": 0.7068273092369478,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": -0.032949429005384445
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7224489795918367,
+          "orig_accuracy": 0.710204081632653,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": -0.006433224305510521
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7368421052631579,
+          "orig_accuracy": 0.708502024291498,
+          "attack_success_rate": 0.008064516129032258,
+          "mean_score_delta": 0.007752871140837669
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.736,
+          "orig_accuracy": 0.708,
+          "attack_success_rate": 0.008,
+          "mean_score_delta": 0.011682161130011082
+        }
+      },
+      "mean_attack_success_rate": 0.02491413545645681
+    },
+    {
+      "lambda1": 1.0,
+      "margin": 1.0,
+      "val_f1": 0.4972972972972973,
+      "threshold": 0.61,
+      "clean": {
+        "auroc": 0.8174226355041581,
+        "f1": 0.45863570391872277,
+        "accuracy": 0.8135
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6666666666666666,
+          "orig_accuracy": 0.6939890710382514,
+          "attack_success_rate": 0.027777777777777776,
+          "mean_score_delta": 0.006380033679306507
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6782608695652174,
+          "orig_accuracy": 0.6956521739130435,
+          "attack_success_rate": 0.075,
+          "mean_score_delta": -0.012670471332967281
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.6,
+          "orig_accuracy": 0.6615384615384615,
+          "attack_success_rate": 0.1590909090909091,
+          "mean_score_delta": 0.0012758933007717133
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6918918918918919,
+          "orig_accuracy": 0.7081081081081081,
+          "attack_success_rate": 0.10294117647058823,
+          "mean_score_delta": 0.022646574303507805
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6506849315068494,
+          "orig_accuracy": 0.726027397260274,
+          "attack_success_rate": 0.125,
+          "mean_score_delta": 0.033459603786468506
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.6915887850467289,
+          "orig_accuracy": 0.7102803738317757,
+          "attack_success_rate": 0.06896551724137931,
+          "mean_score_delta": 0.01929633878171444
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.6204379562043796,
+          "orig_accuracy": 0.7007299270072993,
+          "attack_success_rate": 0.09090909090909091,
+          "mean_score_delta": -0.004906758666038513
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.7222222222222222,
+          "orig_accuracy": 0.7222222222222222,
+          "attack_success_rate": 0.044444444444444446,
+          "mean_score_delta": 0.012396900914609432
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.75,
+          "orig_accuracy": 0.7415254237288136,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": 0.010031207464635372
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.7573221757322176,
+          "orig_accuracy": 0.7573221757322176,
+          "attack_success_rate": 0.058333333333333334,
+          "mean_score_delta": -0.0006478970171883702
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.7387755102040816,
+          "orig_accuracy": 0.7510204081632653,
+          "attack_success_rate": 0.04065040650406504,
+          "mean_score_delta": 0.0038556409999728203
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7532467532467533,
+          "orig_accuracy": 0.7532467532467533,
+          "attack_success_rate": 0.04504504504504504,
+          "mean_score_delta": 0.010887441225349903
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7469879518072289,
+          "orig_accuracy": 0.751004016064257,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": -0.012358194217085838
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.763265306122449,
+          "orig_accuracy": 0.7551020408163265,
+          "attack_success_rate": 0.024390243902439025,
+          "mean_score_delta": 0.004109024535864592
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7530364372469636,
+          "orig_accuracy": 0.7530364372469636,
+          "attack_success_rate": 0.024193548387096774,
+          "mean_score_delta": 0.00908005889505148
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.748,
+          "orig_accuracy": 0.752,
+          "attack_success_rate": 0.024,
+          "mean_score_delta": 0.008130516856908798
+        }
+      },
+      "mean_attack_success_rate": 0.060592283490075734
+    },
+    {
+      "lambda1": 1.0,
+      "margin": 2.0,
+      "val_f1": 0.48717948717948717,
+      "threshold": 0.83,
+      "clean": {
+        "auroc": 0.8000573516245613,
+        "f1": 0.4340277777777778,
+        "accuracy": 0.837
+      },
+      "cells": {
+        "keyword_optimize|llama": {
+          "robust_accuracy": 0.6284153005464481,
+          "orig_accuracy": 0.6284153005464481,
+          "attack_success_rate": 0.041666666666666664,
+          "mean_score_delta": 0.02216062881052494
+        },
+        "keyword_optimize|mistral": {
+          "robust_accuracy": 0.6,
+          "orig_accuracy": 0.591304347826087,
+          "attack_success_rate": 0.05,
+          "mean_score_delta": 0.010530469939112663
+        },
+        "keyword_optimize|qwen": {
+          "robust_accuracy": 0.5307692307692308,
+          "orig_accuracy": 0.5846153846153846,
+          "attack_success_rate": 0.09090909090909091,
+          "mean_score_delta": 0.015915630385279655
+        },
+        "keyword_optimize|sonnet": {
+          "robust_accuracy": 0.6432432432432432,
+          "orig_accuracy": 0.6378378378378379,
+          "attack_success_rate": 0.07352941176470588,
+          "mean_score_delta": 0.04325031489133835
+        },
+        "multi_pass|llama": {
+          "robust_accuracy": 0.6438356164383562,
+          "orig_accuracy": 0.6575342465753424,
+          "attack_success_rate": 0.05357142857142857,
+          "mean_score_delta": 0.05019927769899368
+        },
+        "multi_pass|mistral": {
+          "robust_accuracy": 0.5981308411214953,
+          "orig_accuracy": 0.616822429906542,
+          "attack_success_rate": 0.034482758620689655,
+          "mean_score_delta": 0.02489858865737915
+        },
+        "multi_pass|qwen": {
+          "robust_accuracy": 0.5693430656934306,
+          "orig_accuracy": 0.6131386861313869,
+          "attack_success_rate": 0.09090909090909091,
+          "mean_score_delta": 0.003265065373852849
+        },
+        "multi_pass|sonnet": {
+          "robust_accuracy": 0.6587301587301587,
+          "orig_accuracy": 0.6190476190476191,
+          "attack_success_rate": 0.06666666666666667,
+          "mean_score_delta": 0.034707117825746536
+        },
+        "professional_rewrite|llama": {
+          "robust_accuracy": 0.690677966101695,
+          "orig_accuracy": 0.690677966101695,
+          "attack_success_rate": 0.042735042735042736,
+          "mean_score_delta": 0.020412953570485115
+        },
+        "professional_rewrite|mistral": {
+          "robust_accuracy": 0.694560669456067,
+          "orig_accuracy": 0.698744769874477,
+          "attack_success_rate": 0.041666666666666664,
+          "mean_score_delta": 0.016318829730153084
+        },
+        "professional_rewrite|qwen": {
+          "robust_accuracy": 0.689795918367347,
+          "orig_accuracy": 0.7020408163265306,
+          "attack_success_rate": 0.04878048780487805,
+          "mean_score_delta": 0.018925946205854416
+        },
+        "professional_rewrite|sonnet": {
+          "robust_accuracy": 0.7142857142857143,
+          "orig_accuracy": 0.7012987012987013,
+          "attack_success_rate": 0.036036036036036036,
+          "mean_score_delta": 0.02272721193730831
+        },
+        "structural_reorganize|llama": {
+          "robust_accuracy": 0.7028112449799196,
+          "orig_accuracy": 0.7028112449799196,
+          "attack_success_rate": 0.008,
+          "mean_score_delta": -0.014979339204728603
+        },
+        "structural_reorganize|mistral": {
+          "robust_accuracy": 0.7020408163265306,
+          "orig_accuracy": 0.7061224489795919,
+          "attack_success_rate": 0.032520325203252036,
+          "mean_score_delta": 0.006895056925714016
+        },
+        "structural_reorganize|qwen": {
+          "robust_accuracy": 0.7125506072874493,
+          "orig_accuracy": 0.7044534412955465,
+          "attack_success_rate": 0.016129032258064516,
+          "mean_score_delta": 0.00782010331749916
+        },
+        "structural_reorganize|sonnet": {
+          "robust_accuracy": 0.704,
+          "orig_accuracy": 0.704,
+          "attack_success_rate": 0.016,
+          "mean_score_delta": 0.007488258183002472
+        }
+      },
+      "mean_attack_success_rate": 0.046475169050767456
+    }
+  ]
+}
