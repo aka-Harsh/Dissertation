@@ -1,0 +1,214 @@
+{
+  "frozen_vs_finetuned": {
+    "BERT": {
+      "frozen_auroc": 0.7519345228322946,
+      "finetuned_auroc": 0.8042850378787878,
+      "gain": 0.05235051504649324
+    },
+    "DeBERTa-v3": {
+      "frozen_auroc": 0.6644732953761895,
+      "finetuned_auroc": 0.7620454545454546,
+      "gain": 0.0975721591692651
+    },
+    "E5-large": {
+      "frozen_auroc": 0.7974327486532218,
+      "finetuned_auroc": 0.7894412878787879,
+      "gain": -0.007991460774433912
+    }
+  },
+  "architecture_wilcoxon": {
+    "BERT_vs_DeBERTa-v3": {
+      "mean_diff": -0.07061061233980581,
+      "wilcoxon_stat": 62.0,
+      "p_value": 0.781951904296875,
+      "n_cells": 16
+    },
+    "BERT_vs_E5-large": {
+      "mean_diff": -0.27421808283543214,
+      "wilcoxon_stat": 15.0,
+      "p_value": 0.004180908203125,
+      "n_cells": 16
+    },
+    "DeBERTa-v3_vs_E5-large": {
+      "mean_diff": -0.20360747049562633,
+      "wilcoxon_stat": 17.0,
+      "p_value": 0.00628662109375,
+      "n_cells": 16
+    }
+  },
+  "significant_cells": {
+    "BERT_frozen": {
+      "significant": 15,
+      "positive": 14,
+      "negative": 1,
+      "of": 16
+    },
+    "BERT_fine-tuned": {
+      "significant": 6,
+      "positive": 2,
+      "negative": 4,
+      "of": 16
+    },
+    "DeBERTa-v3_frozen": {
+      "significant": 12,
+      "positive": 12,
+      "negative": 0,
+      "of": 16
+    },
+    "DeBERTa-v3_fine-tuned": {
+      "significant": 6,
+      "positive": 3,
+      "negative": 3,
+      "of": 16
+    },
+    "E5-large_frozen": {
+      "significant": 7,
+      "positive": 7,
+      "negative": 0,
+      "of": 16
+    },
+    "E5-large_fine-tuned": {
+      "significant": 8,
+      "positive": 8,
+      "negative": 0,
+      "of": 16
+    }
+  },
+  "multiple_comparison": {
+    "total_cell_tests": 96,
+    "significant": 54,
+    "positive": 46,
+    "negative": 8,
+    "expected_false_positives_at_0.05": 4.8
+  },
+  "transfer": {
+    "BERT": {
+      "cross_model": {
+        "self_auroc": 0.7208793133339045,
+        "cross_auroc": 0.6640570148288014,
+        "retention": 0.9211764057393841
+      },
+      "cross_strategy": {
+        "self_auroc": 0.7208793133339045,
+        "cross_auroc": 0.6530349834935997,
+        "retention": 0.9058867017191268
+      }
+    },
+    "DeBERTa-v3": {
+      "cross_model": {
+        "self_auroc": 0.6577267399138895,
+        "cross_auroc": 0.6229299728905622,
+        "retention": 0.9470954046540924
+      },
+      "cross_strategy": {
+        "self_auroc": 0.6577267399138895,
+        "cross_auroc": 0.5901029543327737,
+        "retention": 0.8971855917094549
+      }
+    },
+    "E5-large": {
+      "cross_model": {
+        "self_auroc": 0.6698133657781649,
+        "cross_auroc": 0.6142847673667664,
+        "retention": 0.9170984019602425
+      },
+      "cross_strategy": {
+        "self_auroc": 0.6698133657781649,
+        "cross_auroc": 0.6047184066688257,
+        "retention": 0.902816273255888
+      }
+    }
+  },
+  "svd": {
+    "BERT": {
+      "pc1_mean": 0.30774346366524696,
+      "top3_mean": 0.4568382727447897
+    },
+    "DeBERTa-v3": {
+      "pc1_mean": 0.5525157321244478,
+      "top3_mean": 0.792187768034637
+    },
+    "E5-large": {
+      "pc1_mean": 0.3632526583969593,
+      "top3_mean": 0.47552506113424897
+    }
+  },
+  "layer_probing": {
+    "BERT": {
+      "L2": 0.8476094392669284,
+      "L5": 0.8638021637255802,
+      "L9": 0.8630548898133248,
+      "L12": 0.8387476198865358
+    },
+    "DeBERTa-v3": {
+      "L2": 0.8588608982845072,
+      "L5": 0.8669029416052509,
+      "L9": 0.8713091831143734,
+      "L12": 0.8666603464750219
+    },
+    "E5-large": {
+      "L6": 0.8599125223981754,
+      "L12": 0.8749580370476421,
+      "L18": 0.8983670298333224,
+      "L24": 0.8126902057219586
+    }
+  },
+  "fit_delta_cohens_d": {
+    "BERT": {
+      "mean_cohens_d": -0.00700528021611168,
+      "range": [
+        -0.39728602406825303,
+        0.275785127294213
+      ]
+    },
+    "DeBERTa-v3": {
+      "mean_cohens_d": -0.02962133156370149,
+      "range": [
+        -0.6353793998756082,
+        0.263582917909192
+      ]
+    },
+    "E5-large": {
+      "mean_cohens_d": 0.12144063718998854,
+      "range": [
+        -0.11477099037175,
+        0.3154236084275731
+      ]
+    }
+  },
+  "circularity": {
+    "BERT": {
+      "per_attacker": {
+        "qwen": 0.09006883203983307,
+        "llama": -0.35481099784374237,
+        "mistral": -0.021070163464173675,
+        "sonnet": 0.23311267420649529
+      },
+      "labeler_attacker_mean": 0.16159075312316418,
+      "clean_attacker_mean": -0.18794058065395802,
+      "clean_attacker_significant_cells": 4
+    },
+    "DeBERTa-v3": {
+      "per_attacker": {
+        "qwen": -0.08765047788619995,
+        "llama": -0.1292446218430996,
+        "mistral": 0.07998241670429707,
+        "sonnet": 0.36665547732263803
+      },
+      "labeler_attacker_mean": 0.13950249971821904,
+      "clean_attacker_mean": -0.024631102569401264,
+      "clean_attacker_significant_cells": 4
+    },
+    "E5-large": {
+      "per_attacker": {
+        "qwen": 0.22328893467783928,
+        "llama": 0.10459218546748161,
+        "mistral": 0.27708459086716175,
+        "sonnet": 0.43920696526765823
+      },
+      "labeler_attacker_mean": 0.33124794997274876,
+      "clean_attacker_mean": 0.19083838816732168,
+      "clean_attacker_significant_cells": 4
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "per_backbone": {
+    "bert-base-uncased": {
+      "n_seeds": 2,
+      "mean_cos_mean": 0.14743948270916007,
+      "mean_cos_std": 0.22714305780668795,
+      "sig_cells_mean": 7.0,
+      "sig_cells_std": 1.4142135623730951,
+      "per_seed": {
+        "1": {
+          "mean_cos": 0.30805387918371707,
+          "sig_cells": 8
+        },
+        "0": {
+          "mean_cos": -0.013174913765396923,
+          "sig_cells": 6,
+          "note": "canonical/default-seed run"
+        }
+      }
+    },
+    "deberta-v3-base": {
+      "n_seeds": 2,
+      "mean_cos_mean": -0.04303751949919388,
+      "mean_cos_std": 0.1420905876549586,
+      "sig_cells_mean": 5.0,
+      "sig_cells_std": 1.4142135623730951,
+      "per_seed": {
+        "1": {
+          "mean_cos": -0.14351073757279664,
+          "sig_cells": 4
+        },
+        "0": {
+          "mean_cos": 0.05743569857440889,
+          "sig_cells": 6,
+          "note": "canonical/default-seed run"
+        }
+      }
+    },
+    "e5-large-v2": {
+      "n_seeds": 2,
+      "mean_cos_mean": 0.3079669835860841,
+      "mean_cos_std": 0.06636029488687584,
+      "sig_cells_mean": 9.5,
+      "sig_cells_std": 2.1213203435596424,
+      "per_seed": {
+        "1": {
+          "mean_cos": 0.354890798102133,
+          "sig_cells": 11
+        },
+        "0": {
+          "mean_cos": 0.2610431690700352,
+          "sig_cells": 8,
+          "note": "canonical/default-seed run"
+        }
+      }
+    }
+  },
+  "headline_ordering": {
+    "seeds_checked": [
+      0,
+      1
+    ],
+    "e5_leads_in_every_seed": true,
+    "per_seed_e5_leads": {
+      "0": true,
+      "1": true
+    }
+  }
+}

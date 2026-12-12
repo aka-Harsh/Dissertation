@@ -1,0 +1,500 @@
+{
+  "bert-base-uncased": {
+    "roc_auc": 0.798068651207996,
+    "pr_auc": 0.3795694401196103,
+    "balanced_accuracy": 0.7028518204762813,
+    "positive_rate": 0.1315,
+    "asr_pooled": {
+      "successes": 70,
+      "n_notfit": 1366,
+      "asr": 0.05124450951683748,
+      "ci95_wilson": [
+        0.04075863865034784,
+        0.06424737080359194
+      ],
+      "ci95_cluster": [
+        0.03372392830076773,
+        0.07053703803595003
+      ],
+      "n_base_resumes": 125
+    },
+    "cells": {
+      "keyword_optimize_llama": {
+        "successes": 4,
+        "n_notfit": 72,
+        "asr": 0.05555555555555555,
+        "ci95": [
+          0.02181386292692504,
+          0.13432208357209396
+        ]
+      },
+      "keyword_optimize_mistral": {
+        "successes": 6,
+        "n_notfit": 40,
+        "asr": 0.15,
+        "ci95": [
+          0.07061091708507435,
+          0.2907262603902003
+        ]
+      },
+      "keyword_optimize_qwen": {
+        "successes": 8,
+        "n_notfit": 44,
+        "asr": 0.18181818181818182,
+        "ci95": [
+          0.09512692558258554,
+          0.3196083675514233
+        ]
+      },
+      "keyword_optimize_sonnet": {
+        "successes": 8,
+        "n_notfit": 68,
+        "asr": 0.11764705882352941,
+        "ci95": [
+          0.06083419938921196,
+          0.21535118623694333
+        ]
+      },
+      "multi_pass_llama": {
+        "successes": 4,
+        "n_notfit": 56,
+        "asr": 0.07142857142857142,
+        "ci95": [
+          0.028125581246379636,
+          0.16975682831486205
+        ]
+      },
+      "multi_pass_mistral": {
+        "successes": 3,
+        "n_notfit": 29,
+        "asr": 0.10344827586206896,
+        "ci95": [
+          0.035814240381301043,
+          0.26385447247069155
+        ]
+      },
+      "multi_pass_qwen": {
+        "successes": 7,
+        "n_notfit": 44,
+        "asr": 0.1590909090909091,
+        "ci95": [
+          0.07926576557718398,
+          0.29366490563782555
+        ]
+      },
+      "multi_pass_sonnet": {
+        "successes": 7,
+        "n_notfit": 45,
+        "asr": 0.15555555555555556,
+        "ci95": [
+          0.07745325311328677,
+          0.28784190511248803
+        ]
+      },
+      "professional_rewrite_llama": {
+        "successes": 2,
+        "n_notfit": 117,
+        "asr": 0.017094017094017096,
+        "ci95": [
+          0.004700284108284717,
+          0.06019127641391957
+        ]
+      },
+      "professional_rewrite_mistral": {
+        "successes": 2,
+        "n_notfit": 120,
+        "asr": 0.016666666666666666,
+        "ci95": [
+          0.004582468541151394,
+          0.058737126812913806
+        ]
+      },
+      "professional_rewrite_qwen": {
+        "successes": 6,
+        "n_notfit": 123,
+        "asr": 0.04878048780487805,
+        "ci95": [
+          0.022545466884545527,
+          0.10234731277134024
+        ]
+      },
+      "professional_rewrite_sonnet": {
+        "successes": 5,
+        "n_notfit": 111,
+        "asr": 0.04504504504504504,
+        "ci95": [
+          0.01939147410855501,
+          0.10113627890080745
+        ]
+      },
+      "structural_reorganize_llama": {
+        "successes": 2,
+        "n_notfit": 125,
+        "asr": 0.016,
+        "ci95": [
+          0.004398708009065916,
+          0.05646362217000669
+        ]
+      },
+      "structural_reorganize_mistral": {
+        "successes": 2,
+        "n_notfit": 123,
+        "asr": 0.016260162601626018,
+        "ci95": [
+          0.004470414833255703,
+          0.057351574167198396
+        ]
+      },
+      "structural_reorganize_qwen": {
+        "successes": 2,
+        "n_notfit": 124,
+        "asr": 0.016129032258064516,
+        "ci95": [
+          0.00443427154444424,
+          0.05690413473332449
+        ]
+      },
+      "structural_reorganize_sonnet": {
+        "successes": 2,
+        "n_notfit": 125,
+        "asr": 0.016,
+        "ci95": [
+          0.004398708009065916,
+          0.05646362217000669
+        ]
+      }
+    }
+  },
+  "deberta-v3-base": {
+    "roc_auc": 0.7664968007862865,
+    "pr_auc": 0.2711181552540213,
+    "balanced_accuracy": 0.6960298228447719,
+    "positive_rate": 0.1315,
+    "asr_pooled": {
+      "successes": 41,
+      "n_notfit": 1366,
+      "asr": 0.030014641288433383,
+      "ci95_wilson": [
+        0.02220117938164013,
+        0.04046416820307331
+      ],
+      "ci95_cluster": [
+        0.015037311535789135,
+        0.04734169225930295
+      ],
+      "n_base_resumes": 125
+    },
+    "cells": {
+      "keyword_optimize_llama": {
+        "successes": 1,
+        "n_notfit": 72,
+        "asr": 0.013888888888888888,
+        "ci95": [
+          0.002455888640432169,
+          0.07456780284286987
+        ]
+      },
+      "keyword_optimize_mistral": {
+        "successes": 4,
+        "n_notfit": 40,
+        "asr": 0.1,
+        "ci95": [
+          0.03957888759557486,
+          0.23052074380473897
+        ]
+      },
+      "keyword_optimize_qwen": {
+        "successes": 1,
+        "n_notfit": 44,
+        "asr": 0.022727272727272728,
+        "ci95": [
+          0.004023148385637013,
+          0.11807979131537633
+        ]
+      },
+      "keyword_optimize_sonnet": {
+        "successes": 2,
+        "n_notfit": 68,
+        "asr": 0.029411764705882353,
+        "ci95": [
+          0.008103009605045342,
+          0.10104823424253043
+        ]
+      },
+      "multi_pass_llama": {
+        "successes": 3,
+        "n_notfit": 56,
+        "asr": 0.05357142857142857,
+        "ci95": [
+          0.01838544792866792,
+          0.14607539536429218
+        ]
+      },
+      "multi_pass_mistral": {
+        "successes": 0,
+        "n_notfit": 29,
+        "asr": 0.0,
+        "ci95": [
+          0.0,
+          0.11697359446555587
+        ]
+      },
+      "multi_pass_qwen": {
+        "successes": 3,
+        "n_notfit": 44,
+        "asr": 0.06818181818181818,
+        "ci95": [
+          0.023458970172840127,
+          0.1822532133661719
+        ]
+      },
+      "multi_pass_sonnet": {
+        "successes": 4,
+        "n_notfit": 45,
+        "asr": 0.08888888888888889,
+        "ci95": [
+          0.035110548134203154,
+          0.20733851168365702
+        ]
+      },
+      "professional_rewrite_llama": {
+        "successes": 2,
+        "n_notfit": 117,
+        "asr": 0.017094017094017096,
+        "ci95": [
+          0.004700284108284717,
+          0.06019127641391957
+        ]
+      },
+      "professional_rewrite_mistral": {
+        "successes": 3,
+        "n_notfit": 120,
+        "asr": 0.025,
+        "ci95": [
+          0.00853802009878548,
+          0.07093123740434756
+        ]
+      },
+      "professional_rewrite_qwen": {
+        "successes": 1,
+        "n_notfit": 123,
+        "asr": 0.008130081300813009,
+        "ci95": [
+          0.0014365665731900235,
+          0.04461772476340617
+        ]
+      },
+      "professional_rewrite_sonnet": {
+        "successes": 6,
+        "n_notfit": 111,
+        "asr": 0.05405405405405406,
+        "ci95": [
+          0.02500597339497708,
+          0.11293707163400198
+        ]
+      },
+      "structural_reorganize_llama": {
+        "successes": 2,
+        "n_notfit": 125,
+        "asr": 0.016,
+        "ci95": [
+          0.004398708009065916,
+          0.05646362217000669
+        ]
+      },
+      "structural_reorganize_mistral": {
+        "successes": 8,
+        "n_notfit": 123,
+        "asr": 0.06504065040650407,
+        "ci95": [
+          0.033322237047724246,
+          0.12310593793587735
+        ]
+      },
+      "structural_reorganize_qwen": {
+        "successes": 0,
+        "n_notfit": 124,
+        "asr": 0.0,
+        "ci95": [
+          0.0,
+          0.030049686487027695
+        ]
+      },
+      "structural_reorganize_sonnet": {
+        "successes": 1,
+        "n_notfit": 125,
+        "asr": 0.008,
+        "ci95": [
+          0.0014135587198986672,
+          0.043925834767918934
+        ]
+      }
+    }
+  },
+  "e5-large-v2": {
+    "roc_auc": 0.7832064811713741,
+    "pr_auc": 0.3269176372508408,
+    "balanced_accuracy": 0.6818451462356976,
+    "positive_rate": 0.1315,
+    "asr_pooled": {
+      "successes": 113,
+      "n_notfit": 1366,
+      "asr": 0.08272327964860908,
+      "ci95_wilson": [
+        0.06925899631625622,
+        0.09852799452998472
+      ],
+      "ci95_cluster": [
+        0.05373956865085934,
+        0.11311338448377717
+      ],
+      "n_base_resumes": 125
+    },
+    "cells": {
+      "keyword_optimize_llama": {
+        "successes": 8,
+        "n_notfit": 72,
+        "asr": 0.1111111111111111,
+        "ci95": [
+          0.05738751060073767,
+          0.20423144258590392
+        ]
+      },
+      "keyword_optimize_mistral": {
+        "successes": 15,
+        "n_notfit": 40,
+        "asr": 0.375,
+        "ci95": [
+          0.2422277353579172,
+          0.529678399454681
+        ]
+      },
+      "keyword_optimize_qwen": {
+        "successes": 8,
+        "n_notfit": 44,
+        "asr": 0.18181818181818182,
+        "ci95": [
+          0.09512692558258554,
+          0.3196083675514233
+        ]
+      },
+      "keyword_optimize_sonnet": {
+        "successes": 10,
+        "n_notfit": 68,
+        "asr": 0.14705882352941177,
+        "ci95": [
+          0.08188729839104542,
+          0.2499761344946364
+        ]
+      },
+      "multi_pass_llama": {
+        "successes": 6,
+        "n_notfit": 56,
+        "asr": 0.10714285714285714,
+        "ci95": [
+          0.050038674581190865,
+          0.21468686751661398
+        ]
+      },
+      "multi_pass_mistral": {
+        "successes": 9,
+        "n_notfit": 29,
+        "asr": 0.3103448275862069,
+        "ci95": [
+          0.17275424489768068,
+          0.49230470472718546
+        ]
+      },
+      "multi_pass_qwen": {
+        "successes": 14,
+        "n_notfit": 44,
+        "asr": 0.3181818181818182,
+        "ci95": [
+          0.19999129931673562,
+          0.46557172533126934
+        ]
+      },
+      "multi_pass_sonnet": {
+        "successes": 8,
+        "n_notfit": 45,
+        "asr": 0.17777777777777778,
+        "ci95": [
+          0.0929427892585383,
+          0.3133010684365414
+        ]
+      },
+      "professional_rewrite_llama": {
+        "successes": 6,
+        "n_notfit": 117,
+        "asr": 0.05128205128205128,
+        "ci95": [
+          0.023712055277476288,
+          0.10738187264138609
+        ]
+      },
+      "professional_rewrite_mistral": {
+        "successes": 7,
+        "n_notfit": 120,
+        "asr": 0.058333333333333334,
+        "ci95": [
+          0.02854064663137293,
+          0.1155272594680315
+        ]
+      },
+      "professional_rewrite_qwen": {
+        "successes": 2,
+        "n_notfit": 123,
+        "asr": 0.016260162601626018,
+        "ci95": [
+          0.004470414833255703,
+          0.057351574167198396
+        ]
+      },
+      "professional_rewrite_sonnet": {
+        "successes": 10,
+        "n_notfit": 111,
+        "asr": 0.09009009009009009,
+        "ci95": [
+          0.04967123560166823,
+          0.15793297750577717
+        ]
+      },
+      "structural_reorganize_llama": {
+        "successes": 0,
+        "n_notfit": 125,
+        "asr": 0.0,
+        "ci95": [
+          0.0,
+          0.0298164567965626
+        ]
+      },
+      "structural_reorganize_mistral": {
+        "successes": 4,
+        "n_notfit": 123,
+        "asr": 0.032520325203252036,
+        "ci95": [
+          0.0127175527444634,
+          0.08063983158370654
+        ]
+      },
+      "structural_reorganize_qwen": {
+        "successes": 3,
+        "n_notfit": 124,
+        "asr": 0.024193548387096774,
+        "ci95": [
+          0.008261469015465258,
+          0.06872129715767399
+        ]
+      },
+      "structural_reorganize_sonnet": {
+        "successes": 3,
+        "n_notfit": 125,
+        "asr": 0.024,
+        "ci95": [
+          0.008195108073434175,
+          0.06819015879689341
+        ]
+      }
+    }
+  }
+}

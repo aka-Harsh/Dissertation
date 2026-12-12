@@ -1,0 +1,34 @@
+{
+  "BERT": {
+    "objective": "masked-LM",
+    "anisotropy": 0.8495078016288151,
+    "uniformity": -0.5809914932649168,
+    "alignment": 0.09038581845821654,
+    "entanglement_frozen": 0.36065395921468735,
+    "entanglement_ft": -0.013174913765396923
+  },
+  "DeBERTa": {
+    "objective": "replaced-token",
+    "anisotropy": 0.9485739978959264,
+    "uniformity": -0.18214044049414568,
+    "alignment": 0.04287979373405791,
+    "entanglement_frozen": 0.4124899646267295,
+    "entanglement_ft": 0.05743569857440889
+  },
+  "E5-large": {
+    "objective": "contrastive/retrieval",
+    "anisotropy": 0.8059454125076667,
+    "uniformity": -0.76774157036239,
+    "alignment": 0.06790240067662344,
+    "entanglement_frozen": 0.09320580936037004,
+    "entanglement_ft": 0.2610431690700352
+  },
+  "bge-base": {
+    "objective": "contrastive/retrieval",
+    "anisotropy": 0.6905002018796429,
+    "uniformity": -1.2129380504671274,
+    "alignment": 0.10197322883159074,
+    "entanglement_frozen": 0.06404603665578179,
+    "entanglement_ft": 0.41318770218640566
+  }
+}
